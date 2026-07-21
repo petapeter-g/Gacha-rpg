@@ -1,0 +1,38 @@
+; Engine configuration file.
+; Godot 4.x
+
+config_version=5
+
+[application]
+
+config/name="Gacha RPG Pixel"
+config/features=PackedStringArray("4.3", "Mobile")
+run/main_scene="res://scenes/TutorialScreen.tscn"
+config/icon="res://icon.svg"
+
+[autoload]
+
+CharacterDatabase="*res://scripts/characters/CharacterDatabase.gd"
+ProgressionSystem="*res://scripts/progression/ProgressionSystem.gd"
+SaveSystem="*res://scripts/autoload/SaveSystem.gd"
+BattleContext="*res://scripts/autoload/BattleContext.gd"
+SoundManager="*res://scripts/autoload/SoundManager.gd"
+SceneManager="*res://scripts/autoload/SceneManager.gd"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/handheld/orientation="portrait"
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+renderer/rendering_method="mobile"
+environment/defaults/default_clear_color=Color(0.1, 0.08, 0.12, 1)
+
+[gui]
+
+theme/custom="res://assets/theme/game_theme.tres"
